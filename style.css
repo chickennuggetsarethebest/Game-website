@@ -1,0 +1,55 @@
+p{font-size:20px;
+font-weight:700;
+
+}
+body{
+text-align:center
+}
+.container{display:flex;
+height:500px;width:100% ;
+background-color:violet;
+padding:30px;
+}
+.item{width:400px;height:500px ;
+background-color:blue;
+margin-left:30px;
+
+
+}
+.item{
+  background-position:top ;  
+}
+.team-1{
+  background-image:url(owen.jpeg);
+}
+.team-2{ background-image:url(mum.jpeg);
+  background-position:center;
+}
+.team-3{
+  background-image:url(Grace.JPG);
+  background-position:center;
+  background-size: cover;
+}
+.header{ background-color: black; 
+  width:100%;height:50px;
+  color:white;
+  display:flex;
+  padding-left:20px;
+}
+li{list-style:none;
+  padding-left :300px ;
+  font-size:25px;
+}
+a{color: white;
+
+
+}
+form{color:peru;
+  background-color: black;
+}
+button{
+background-color:greenyellow;
+height:50px;
+width:100px;
+}
+
